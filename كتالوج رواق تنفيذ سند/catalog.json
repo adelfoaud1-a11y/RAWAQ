@@ -1,0 +1,180 @@
+{
+ "appName": "رواق",
+ "model": {
+  "name": "سرير نجوم",
+  "slug": "nujum"
+ },
+ "colors": [
+  {
+   "name": "رصاصي رمادي",
+   "tone": "#8d8d92"
+  },
+  {
+   "name": "رصاصي فاتح",
+   "tone": "#bdbdc2"
+  },
+  {
+   "name": "بيج",
+   "tone": "#d8c6a8"
+  },
+  {
+   "name": "سكري فاتح",
+   "tone": "#eae1d0"
+  },
+  {
+   "name": "كافية بيج",
+   "tone": "#c3a682"
+  },
+  {
+   "name": "أزرق",
+   "tone": "#3d5a80"
+  },
+  {
+   "name": "أسود",
+   "tone": "#1b1b1d"
+  },
+  {
+   "name": "وردي غامق",
+   "tone": "#a35d6e"
+  },
+  {
+   "name": "سكري",
+   "tone": "#f0e7d7"
+  },
+  {
+   "name": "جملي",
+   "tone": "#c9a06c"
+  },
+  {
+   "name": "بني فاتح",
+   "tone": "#9a6b4f"
+  },
+  {
+   "name": "بني غامق",
+   "tone": "#5f4128"
+  }
+ ],
+ "sizes": [
+  {
+   "key": "90",
+   "label": "90 × 190",
+   "section": "نفر"
+  },
+  {
+   "key": "120",
+   "label": "120 × 200",
+   "section": "نفر ونص"
+  },
+  {
+   "key": "140",
+   "label": "140 × 200",
+   "section": "نفر ونص"
+  },
+  {
+   "key": "180",
+   "label": "180 × 200",
+   "section": "نفرين"
+  },
+  {
+   "key": "200",
+   "label": "200 × 200",
+   "section": "نفرين"
+  }
+ ],
+ "codes": {
+  "prefix": "440202",
+  "start": 1,
+  "pad": 4
+ },
+ "photos": {
+  "90": {
+   "0": {
+    "withMattress": "photos/nujum-kd-with-mattress.jpg",
+    "withoutMattress": "photos/nujum-kd-without-mattress.jpg",
+    "closeup": "photos/nujum-kd-closeup.jpg",
+    "side": "photos/nujum-kd-side.jpg",
+    "box": "photos/nujum-box.jpg"
+   },
+   "1": {
+    "withMattress": "photos/nujum-c2-kd-mattress.jpg",
+    "withoutMattress": "photos/nujum-c2-kd-nomattress.jpg",
+    "closeup": "photos/nujum-c2-closeup.jpg",
+    "side": "photos/nujum-c2-side.jpg",
+    "box": "photos/nujum-c2-box.jpg"
+   },
+   "2": {
+    "withMattress": "photos/nujum-c3-kd-mattress.jpg",
+    "withoutMattress": "photos/nujum-c3-kd-nomattress.jpg",
+    "closeup": "photos/nujum-c3-closeup.jpg",
+    "side": "photos/nujum-c3-side.jpg",
+    "box": "photos/nujum-c3-box.jpg"
+   },
+   "3": {
+    "withMattress": "photos/nujum-c4-kd-mattress.jpg",
+    "withoutMattress": "photos/nujum-c4-kd-nomattress.jpg",
+    "closeup": "photos/nujum-c4-closeup.jpg",
+    "side": "photos/nujum-c4-side.jpg",
+    "box": "photos/nujum-c4-box.jpg"
+   },
+   "4": {
+    "withMattress": "photos/nujum-c5-kd-mattress.jpg",
+    "withoutMattress": "photos/nujum-c5-kd-nomattress.jpg",
+    "closeup": "photos/nujum-c5-closeup.jpg",
+    "side": "photos/nujum-c5-side.jpg",
+    "box": "photos/nujum-c5-box.jpg"
+   },
+   "5": {
+    "withMattress": "photos/nujum-c6-kd-mattress.jpg",
+    "withoutMattress": "photos/nujum-c6-kd-nomattress.jpg",
+    "closeup": "photos/nujum-c6-closeup.jpg",
+    "side": "photos/nujum-c6-side.jpg",
+    "box": "photos/nujum-c6-box.jpg"
+   },
+   "6": {
+    "withMattress": "photos/nujum-c7-kd-mattress.jpg",
+    "withoutMattress": "photos/nujum-c7-kd-nomattress.jpg",
+    "closeup": "photos/nujum-c7-closeup.jpg",
+    "side": "photos/nujum-c7-side.jpg",
+    "box": "photos/nujum-c7-box.jpg"
+   },
+   "7": {
+    "withMattress": "photos/nujum-c8-kd-mattress.jpg",
+    "withoutMattress": "photos/nujum-c8-kd-nomattress.jpg",
+    "closeup": "photos/nujum-c8-closeup.jpg",
+    "side": "photos/nujum-c8-side.jpg",
+    "box": "photos/nujum-c8-box.jpg"
+   },
+   "8": {
+    "withMattress": "photos/nujum-c9-kd-mattress.jpg",
+    "withoutMattress": "photos/nujum-c9-kd-nomattress.jpg",
+    "closeup": "photos/nujum-c9-closeup.jpg",
+    "side": "photos/nujum-c9-side.jpg",
+    "box": "photos/nujum-c9-box.jpg"
+   },
+   "9": {
+    "withMattress": "photos/nujum-c10-kd-mattress.jpg",
+    "withoutMattress": "photos/nujum-c10-kd-nomattress.jpg",
+    "closeup": "photos/nujum-c10-closeup.jpg",
+    "side": "photos/nujum-c10-side.jpg",
+    "box": "photos/nujum-c10-box.jpg"
+   },
+   "10": {
+    "withMattress": "photos/nujum-c11-kd-mattress.jpg",
+    "withoutMattress": "photos/nujum-c11-kd-nomattress.jpg",
+    "closeup": "photos/nujum-c11-closeup.jpg",
+    "side": "photos/nujum-c11-side.jpg",
+    "box": "photos/nujum-c11-box.jpg"
+   },
+   "11": {
+    "withMattress": "photos/nujum-c12-kd-mattress.jpg",
+    "withoutMattress": "photos/nujum-c12-kd-nomattress.jpg",
+    "closeup": "photos/nujum-c12-closeup.jpg",
+    "side": "photos/nujum-c12-side.jpg",
+    "box": "photos/nujum-c12-box.jpg"
+   }
+  }
+ },
+ "dims": {
+  "90": "photos/nujum-dims.svg"
+ }
+}
