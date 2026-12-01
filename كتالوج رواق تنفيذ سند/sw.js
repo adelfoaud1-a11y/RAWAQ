@@ -1,4 +1,4 @@
-const CACHE = 'rawaj-mx40avz0';
+const CACHE = 'rawaj-mx4jeqdf';
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './index.html'])).then(() => self.skipWaiting()));
 });
