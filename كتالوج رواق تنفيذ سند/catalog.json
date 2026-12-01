@@ -1,8 +1,8 @@
 {
  "appName": "رواق",
  "model": {
-  "name": "سرير نجوم",
-  "slug": "nujum"
+  "name": "سرير النجمة",
+  "slug": "alnjma"
  },
  "colors": [
   {
@@ -175,6 +175,10 @@
   }
  },
  "dims": {
-  "90": "photos/nujum-dims.svg"
+  "90": "photos/nujum-dims-90.svg",
+  "120": "photos/nujum-dims-120.svg",
+  "140": "photos/nujum-dims-140.svg",
+  "180": "photos/nujum-dims-180.svg",
+  "200": "photos/nujum-dims-200.svg"
  }
 }
